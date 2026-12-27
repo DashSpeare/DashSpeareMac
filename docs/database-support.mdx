@@ -1,5 +1,5 @@
 ---
-title: "Database support and Preview limits"
+title: "Database support and capabilities"
 description: "Support is specific to the engine and operation."
 ---
 
@@ -7,14 +7,14 @@ description: "Support is specific to the engine and operation."
 
 **PostgreSQL and SQL Server** are the main database workflows for this version. The app also offers local SQLite and DuckDB files, MySQL and MariaDB connections, and connections across document, key-value, graph, time-series, search, vector and cloud database families.
 
-A connection tile is not a promise that every engine supports the same catalog, query language, plans, edits, cancellation, backup or report behavior. Read the disclosure on that connection form and **Help ▸ DashSpeare Help ▸ Preview engines**.
+A connection tile is not a promise that every engine supports the same catalog, query language, plans, edits, cancellation, backup or report behavior. Read the disclosure on that connection form and the engine-specific guidance in **Help ▸ DashSpeare Help**.
 
 ## Choose by the work you need
 
 | Family | Examples offered | Important boundary |
 | --- | --- | --- |
 | Relational and local files | PostgreSQL, SQL Server, MySQL, MariaDB, SQLite, DuckDB | Features, server versions and write support vary. |
-| Other SQL engines | Oracle, ClickHouse, CockroachDB, TiDB, Trino and compatible services | Many are marked Preview; compatibility does not establish hosted-service behavior. |
+| Other SQL engines | Oracle, ClickHouse, CockroachDB, TiDB, Trino and compatible services | Catalog, query, edit and cancellation support vary; protocol compatibility does not establish hosted-service behavior. |
 | Documents and key-value | MongoDB, Redis, Valkey, etcd | Document fields can be inferred from a sample; key and command semantics differ from SQL tables. |
 | Graph, time-series and search | Neo4j, InfluxDB, Elasticsearch, OpenSearch | Use the engine's language and operation-specific limits. |
 | Vector | Qdrant; read-only Weaviate object browsing | Collection and search workflows are bounded; do not assume relational editing or arbitrary scale. |

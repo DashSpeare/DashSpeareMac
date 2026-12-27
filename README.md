@@ -7,13 +7,17 @@
 <p align="center">Connect to your data. Write a query. Explore the result. Build a report.<br />Keep the whole workflow in one Mac app.</p>
 
 <p align="center">
-  <a href="https://github.com/DashSpeare/DashSpeareMac/releases">Downloads</a> ·
+  <a href="https://github.com/DashSpeare/DashSpeareMac/releases/download/v0.1.0/DashSpeare-0.1.0-1.dmg">Download 0.1.0</a> ·
   <a href="docs/index.mdx">Documentation</a> ·
   <a href="CHANGELOG.md">Changelog</a> ·
   <a href="https://dashspeare.com">Website</a>
 </p>
 
-**macOS 26.5+ · Apple silicon and Intel · English and Vietnamese**
+**Available now: 0.1.0 · Build 1 · macOS 26.5+**
+
+Universal app for **Apple silicon and Intel**, with **English and Vietnamese**. Developer ID signed and Apple notarized. No license activation required.
+
+[Release notes](https://github.com/DashSpeare/DashSpeareMac/releases/tag/v0.1.0) · [Verify your download](docs/installation.mdx#verify-a-download) · [Five-minute quickstart](docs/quickstart.mdx)
 
 This repository is the home for DashSpeare downloads, documentation, update feed and user feedback. DashSpeare is proprietary software; application source is not distributed here.
 
@@ -31,7 +35,7 @@ This repository is the home for DashSpeare downloads, documentation, update feed
 | **Work with files** | Open SQLite and DuckDB databases or analyze CSV, Excel, JSON and Parquet data on your Mac. |
 | **Ask in context** | Use a model on your Mac or a provider you configure, with a visible context summary and approval for database reads. |
 
-Capabilities depend on the engine and connection permissions. [Database support](docs/database-support.mdx) distinguishes the main engines from Preview connections and service-specific limits.
+Capabilities depend on the engine and connection permissions. [Database support](docs/database-support.mdx) explains engine-specific capabilities, supported operations and service-specific limits.
 
 ## Get started
 
@@ -66,7 +70,7 @@ The built-in **Sample Store** lets you try this without providing database crede
 
 ## What changed
 
-**0.1.0 · Build 1** is the first public release:
+**0.1.0 · Build 1 · December 27, 2026** — the first public release:
 
 - A native workspace for database connections, SQL, result exploration and reports.
 - Reusable relationships and measures, charts, report pages and interactive slicers.

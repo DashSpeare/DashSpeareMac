@@ -31,7 +31,7 @@ Build **1** · macOS **26.5 or later** · English and Vietnamese.
 
 ### Before relying on a workflow
 
-- PostgreSQL and SQL Server are the main engines. Other engine capabilities and Preview limits vary; read [database support](https://github.com/DashSpeare/DashSpeareMac/blob/main/docs/database-support.mdx) and the disclosure in the connection form.
+- PostgreSQL and SQL Server are the main engines. Other engine capabilities and limits vary; read [database support](https://github.com/DashSpeare/DashSpeareMac/blob/main/docs/database-support.mdx) and the disclosure in the connection form.
 - Production connections stay read-only. Staging opens read-only; temporary writes are available only for PostgreSQL, MySQL and SQL Server. Use restricted database permissions as well as app-level checks.
 - Pending grid edits are lost if the app or Mac stops unexpectedly. Deleted rows cannot be recovered after commit through the editor.
 - MongoDB and ClickHouse row deletes use the row key and do not detect every concurrent change.
