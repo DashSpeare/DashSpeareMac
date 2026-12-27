@@ -1,94 +1,82 @@
-<p align="center">
-  <img src="docs/images/app-icon.png" alt="DashSpeare app icon" width="112" />
-</p>
+# DashSpeare
 
-<h1 align="center">DashSpeare</h1>
-<p align="center"><strong>The native data workspace for Mac — from database to insight.</strong></p>
-<p align="center">Connect to your data. Write a query. Explore the result. Build a report.<br />Keep the whole workflow in one Mac app.</p>
+Native SQL client, database management and business intelligence for Mac.
 
-<p align="center">
-  <a href="https://github.com/DashSpeare/DashSpeareMac/releases/download/v0.1.0/DashSpeare-0.1.0-1.dmg">Download 0.1.0</a> ·
-  <a href="docs/index.mdx">Documentation</a> ·
-  <a href="CHANGELOG.md">Changelog</a> ·
-  <a href="https://dashspeare.com">Website</a>
-</p>
+[Download for Mac](https://github.com/DashSpeare/DashSpeareMac/releases/download/v0.1.0/DashSpeare-0.1.0-1.dmg) · [Website](https://dashspeare.com/) · [Documentation](docs/index.mdx) · [Support](SUPPORT.md)
 
-**Available now: 0.1.0 · Build 1 · macOS 26.5+**
+## Changelog
 
-Universal app for **Apple silicon and Intel**, with **English and Vietnamese**. Developer ID signed and Apple notarized. No license activation required.
+### 0.1.0 · Build 1 — December 27, 2026
 
-[Release notes](https://github.com/DashSpeare/DashSpeareMac/releases/tag/v0.1.0) · [Verify your download](docs/installation.mdx#verify-a-download) · [Five-minute quickstart](docs/quickstart.mdx)
+First public release. Available for **macOS 26.5 or later**, on **Apple silicon and Intel**. English and Vietnamese. Developer ID signed and Apple notarized; no license activation required.
 
-This repository is the home for DashSpeare downloads, documentation, update feed and user feedback. DashSpeare is proprietary software; application source is not distributed here.
+- Database connections, schema browsing, SQL editing, query history and execution plans.
+- Result grids, column profiling, chart building and reviewed row edits on supported connections.
+- Semantic relationships, measures, report pages, dashboards and interactive slicers.
+- Local data files, report exchange, PDF and PowerPoint exports, and optional contextual assistance.
 
-## Start with a question. Finish with an insight.
+[Full changelog and known limitations](CHANGELOG.md) · [Release notes](https://github.com/DashSpeare/DashSpeareMac/releases/tag/v0.1.0) · [SHA-256 checksum](https://github.com/DashSpeare/DashSpeareMac/releases/download/v0.1.0/DashSpeare-0.1.0-1.dmg.sha256)
 
-| Your task | In DashSpeare |
-| --- | --- |
-| **Connect and discover** | Save connections, browse schemas and tables, use SSH or a proxy, and keep passwords in the macOS Keychain. |
-| **Write and understand SQL** | Completion, saved queries, query history, execution plans and cancellation beside the results. |
-| **Work with rows** | Filter, sort, copy and stage changes in the result grid; review the statements before committing supported edits. |
-| **Explore a result** | Profile columns, inspect distributions and turn a result into a chart without moving it to another app. |
-| **Model once** | Define relationships, measures and calculated fields for reuse in charts and reports. |
-| **Build a report** | Arrange charts, tables, matrices and metric cards on pages; connect slicers and selections. |
-| **Share your findings** | Save a DashSpeare report, export PDF, PowerPoint or a web page, or exchange supported report definitions with other tools. |
-| **Work with files** | Open SQLite and DuckDB databases or analyze CSV, Excel, JSON and Parquet data on your Mac. |
-| **Ask in context** | Use a model on your Mac or a provider you configure, with a visible context summary and approval for database reads. |
+## Database queries, analysis and reports
 
-Capabilities depend on the engine and connection permissions. [Database support](docs/database-support.mdx) explains engine-specific capabilities, supported operations and service-specific limits.
+DashSpeare brings database management, SQL development, data visualization and reporting into one native macOS workspace. Browse a schema, run SQL, inspect the result and use the same data in a chart or report.
 
-## Get started
+![DashSpeare report dashboard on macOS with revenue charts, metric cards and region and channel slicers](docs/images/dashspeare-report-dashboard.webp)
 
-**Available now: DashSpeare 0.1.0 · Build 1.** [Download the signed, notarized DMG](https://github.com/DashSpeare/DashSpeareMac/releases/download/v0.1.0/DashSpeare-0.1.0-1.dmg) · [SHA-256 checksum](https://github.com/DashSpeare/DashSpeareMac/releases/download/v0.1.0/DashSpeare-0.1.0-1.dmg.sha256). The app is a universal binary for Apple silicon and Intel Macs.
+*Report pages with charts, metrics and interactive filters. All screenshots show the built-in Sample Store with fictional data.*
 
-To install:
+### SQL editor and database management
 
-1. Download the DMG and its matching `.sha256` file from the same release.
+Browse tables and schemas, write SQL with completion, reuse saved queries and inspect execution plans where supported. Filter, sort and copy rows in the result grid. Supported row edits are staged for review before commit.
+
+![DashSpeare SQL client for Mac showing a query, database navigator and result grid](docs/images/dashspeare-sql-client.webp)
+
+### Data visualization and business intelligence
+
+Profile columns, inspect distributions and build charts from query results. Define relationships, measures and calculated fields for reuse in reports. Arrange charts, tables, matrices and metric cards on report pages, with slicers and linked selections.
+
+![DashSpeare chart builder showing a time-series visualization and field configuration](docs/images/dashspeare-chart-builder.webp)
+
+### Local analysis and report exports
+
+Work with SQLite and DuckDB databases and supported CSV, Excel, JSON and Parquet files. Save DashSpeare reports or export PDF, PowerPoint and web pages. Import and export of other report formats have format-specific limitations; see the [report exchange guide](docs/report-exchange.mdx).
+
+### Contextual assistance
+
+Use an optional model on your Mac or a provider you configure. Review the context summary and approve database reads before sharing context. Core database, chart and report workflows do not require an assistant provider.
+
+## Database support
+
+**PostgreSQL and SQL Server** are the main database workflows for 0.1.0. DashSpeare also offers local SQLite and DuckDB workflows, MySQL and MariaDB connections, and connections across other database families.
+
+Catalog browsing, SQL dialects, editing, cancellation and service support differ by engine. Check the [database support guide](docs/database-support.mdx) for the operations and server versions you need.
+
+## Installation
+
+1. Download the [DMG](https://github.com/DashSpeare/DashSpeareMac/releases/download/v0.1.0/DashSpeare-0.1.0-1.dmg) and matching [checksum](https://github.com/DashSpeare/DashSpeareMac/releases/download/v0.1.0/DashSpeare-0.1.0-1.dmg.sha256).
 2. Open the DMG and drag **DashSpeare** to **Applications**.
-3. Open DashSpeare from Applications. Choose **Try the Sample Store** to explore invented shop data, or **File ▸ New Connection…** to connect your own database.
+3. Open the app and choose **Try the Sample Store**, or **File ▸ New Connection…** to connect a database.
 
-See [installation and download verification](docs/installation.mdx) and the [five-minute quickstart](docs/quickstart.mdx). A Mac running **macOS 26.5 or later** is required. DashSpeare 0.1.0 requires no license activation.
+See [download verification and updates](docs/installation.mdx) and the [quickstart](docs/quickstart.mdx). To check for a new version, choose **DashSpeare ▸ Check for Updates…**.
 
-## From database to report
+## Documentation
 
-1. **Connect:** enter your database details and use **Test Connection**.
-2. **Query:** read a table or run a small query; inspect its results and execution plan where supported.
-3. **Explore:** profile the columns and choose a chart for the question you are answering.
-4. **Report:** choose **Add to Report**, arrange the page and add a slicer.
-5. **Share:** review the export scope, then save a report file or export the page.
-
-The built-in **Sample Store** lets you try this without providing database credentials. Its records are fictional and stay visibly identified as sample data.
-
-## Read the guides
-
-| Get connected | Work with data | Understand and share |
+| Database work | Analysis and reporting | Privacy and support |
 | --- | --- | --- |
-| [Install and update](docs/installation.mdx) | [Queries and row edits](docs/querying.mdx) | [Charts and reports](docs/reports.mdx) |
-| [Your first workflow](docs/quickstart.mdx) | [Data files and exports](docs/data-files.mdx) | [Report exchange](docs/report-exchange.mdx) |
-| [Connections, SSH and TLS](docs/connections.mdx) | [Privacy and safety](docs/privacy-and-safety.mdx) | [The contextual assistant](docs/assistant.mdx) |
-| [Database support](docs/database-support.mdx) | [Troubleshooting](docs/troubleshooting.mdx) | [Help and feedback](SUPPORT.md) |
+| [Connections, SSH and TLS](docs/connections.mdx) | [Charts and reports](docs/reports.mdx) | [Privacy and safety](docs/privacy-and-safety.mdx) |
+| [SQL queries and row edits](docs/querying.mdx) | [Data files and exports](docs/data-files.mdx) | [Contextual assistant](docs/assistant.mdx) |
+| [Database support](docs/database-support.mdx) | [Report exchange](docs/report-exchange.mdx) | [Troubleshooting](docs/troubleshooting.mdx) |
 
-## What changed
+## Data safety
 
-**0.1.0 · Build 1 · December 27, 2026** — the first public release:
+New connections open read-only by default. Production connections stay read-only; temporary staging writes are limited to supported engines. Use database accounts with appropriate permissions as well as app-level controls.
 
-- A native workspace for database connections, SQL, result exploration and reports.
-- Reusable relationships and measures, charts, report pages and interactive slicers.
-- Local data-file workflows, reviewed row edits, exports and contextual assistance.
+Passwords and provider keys are stored in macOS Keychain. Exports, shared reports and external model requests can contain database values. Review their scope and destination before sharing.
 
-Read the [full version notes and limitations](CHANGELOG.md). Release availability and downloadable files are recorded on [GitHub Releases](https://github.com/DashSpeare/DashSpeareMac/releases).
+## Support and feedback
 
-## Keep control of your data
+[Report a bug](https://github.com/DashSpeare/DashSpeareMac/issues/new?template=bug_report.yml) · [Request a feature](https://github.com/DashSpeare/DashSpeareMac/issues/new?template=feature_request.yml) · [Contact support](SUPPORT.md) · [Report a security issue privately](SECURITY.md)
 
-New connections open read-only by default. Production connections remain read-only. Staging writes are time-limited and available only on supported engines. Use database accounts with the least permissions needed: read-only checks cannot prove that every server-side function or view has no side effects.
+Public issues must not contain credentials, private server addresses or customer data. For help, email **support@dashspeare.com**.
 
-Passwords and provider keys are stored in Keychain. An export, a shared report or a message to an external model can contain database values; inspect the scope before sending it. See [privacy and safety](docs/privacy-and-safety.mdx).
-
-## Help improve DashSpeare
-
-- [Report a bug](https://github.com/DashSpeare/DashSpeareMac/issues/new?template=bug_report.yml): include the app version/build, macOS version and steps using invented data.
-- [Request a feature](https://github.com/DashSpeare/DashSpeareMac/issues/new?template=feature_request.yml): describe the task, the obstacle and the result you need.
-- [Ask for help](SUPPORT.md): use the built-in Help book or contact support@dashspeare.com.
-- [Report a security issue privately](SECURITY.md).
-
-Issues and attachments are public. Never include credentials, private server addresses, connection strings, customer data or unreviewed logs.
+DashSpeare is proprietary software. This repository provides official downloads, documentation, release notes and the update feed. Application source code is not distributed here.

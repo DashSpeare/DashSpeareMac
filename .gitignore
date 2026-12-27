@@ -22,3 +22,6 @@
 !/docs/images/
 /docs/images/*
 !/docs/images/app-icon.png
+!/docs/images/dashspeare-report-dashboard.webp
+!/docs/images/dashspeare-sql-client.webp
+!/docs/images/dashspeare-chart-builder.webp
