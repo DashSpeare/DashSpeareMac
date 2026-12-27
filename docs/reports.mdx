@@ -1,0 +1,30 @@
+---
+title: "Charts, models and reports"
+description: "Turn a result into reusable analysis and a page readers can explore."
+---
+
+## Explore before choosing a chart
+
+Profile a result to understand column types, missing values and distributions. Check the sample size and any row limit. Choose the fields, aggregation and chart that match the question; compare the visual's totals with the source query.
+
+## Reuse a model
+
+Relationships describe how tables join. Measures and calculated fields give shared definitions to charts and reports. Validate join cardinality and aggregation with a small known example to avoid duplicated totals. A saved definition still depends on the mapped connection and the permissions of its database login.
+
+## Build a page
+
+Under a result or chart choose **Add to Report**, select a report and page, then add the visual. Use charts, tables, matrices and metric cards together. Drag a card by its handle to move it and its corner to resize it.
+
+Add slicers to narrow the page. Use **Edit Interactions** to decide which cards a selection filters or highlights. Check the meaning of totals after every filter and selection. **Refresh All** reads the cards again.
+
+## Save and reopen
+
+Use **Report ▸ Export ▸ DashSpeare Report…** for a `.dashspearereport` file. Review the export sheet: report definitions, SQL and saved values can be included. Some locally imported data can be embedded only after you choose it. The file does not carry database passwords.
+
+On import, review the SQL and map each source to a saved connection. An imported join needs approval. The reader's database permissions determine which new rows can be read.
+
+## Share and present
+
+Export PDF, PowerPoint or a web page after checking the output and its included values. In a Team Folder, each report is a file in a folder you already share; DashSpeare does not host it. Anyone with access to that folder can read its SQL and included values. Changes are reviewed before being adopted.
+
+Test a copy with your folder service and backup process before using it for important work. Folder permissions and database permissions are separate; removing one does not revoke data already copied. See [report exchange](report-exchange.mdx) and [privacy and safety](privacy-and-safety.mdx).

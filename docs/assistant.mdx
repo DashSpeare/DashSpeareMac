@@ -1,0 +1,26 @@
+---
+title: "Ask with context"
+description: "Choose the provider and review the data a question will send."
+---
+
+## Choose a model
+
+The assistant is off until configured. In **Settings ▸ Privacy & Security**, choose an available model on your Mac, Apple's on-device model where supported, or an external provider. Provider keys stay in Keychain. Local model availability depends on your Mac and its setup.
+
+## Review the context
+
+Open **Ask DashSpeare** in the Inspector. Before sending, inspect the privacy summary: provider, local or remote destination, columns, sampled rows, computed figures and conversation context. Exclude columns whose values should not be sent.
+
+A schema name, category label, query, error message or attached image can itself be private. Image metadata removal does not hide text or people visible in the image. Use invented examples until you understand what is included.
+
+## Explain and propose
+
+Ask about a query, result, plan or chart. The app computes chart facts locally for **Explain Chart** and **Explain Page**; these actions send nothing. Polishing those explanations with a model is a separate action with a context review.
+
+Treat generated SQL and explanations as suggestions. Check schema names, totals, joins and permissions. A fluent explanation is not evidence that a number is correct.
+
+## Database reads
+
+Agent mode can propose a read-only query or request sample rows. Reads wait for approval unless you allow them on that connection. Review the full statement and source before approving. The app's read-only checks do not prove that every function or view is free of side effects; use restricted database credentials.
+
+Use **Stop** or **Esc** to stop an answer. External providers have their own terms, retention and charges. See [privacy and safety](privacy-and-safety.mdx).

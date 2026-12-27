@@ -1,0 +1,22 @@
+---
+title: "Exchange report definitions"
+description: "Import and export report definitions in supported external file formats."
+---
+
+## Supported exchanges
+
+DashSpeare imports report and model definitions from a Power BI project or template and from a Tableau workbook, and metric definitions from a dbt project. It can export supported report definitions as a Power BI project or Tableau workbook. These are file exchanges, not a hosted connection to another product.
+
+Read the import or export review. It lists what carries across, what changes and what is omitted. Validate dimensions, relationships and a few totals in the receiving tool before depending on the result.
+
+## Important limits
+
+- The model inside a `.pbix` file cannot be read. Use a Power BI project or template for model import.
+- Importing Tableau workbook files omits extracts, custom SQL, unions, groups, bins and stories.
+- Power BI and Tableau export is limited to reports on PostgreSQL or SQL Server.
+- Exported definitions contain no database rows or passwords, but SQL, names and saved definitions can still be sensitive.
+- Export does not carry row-level security. The receiving user's database account determines which rows they can see.
+- Model Views, prepared tables, SQL-built cards, bookmarks, drill-through, tooltip pages, alerts, themes and detailed chart formatting do not all transfer.
+- A chart without a supported equivalent is omitted or disclosed in the review.
+
+Use **Copy Export Notes** to keep the exact omission list for your report. The exchange workflow has been exercised with invented sample files; it has not been established against every real-world workbook or project. Keep the original and check the imported result.

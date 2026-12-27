@@ -1,0 +1,54 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "DashSpeare",
+  "colors": {
+    "primary": "#4F46E5",
+    "light": "#6366F1",
+    "dark": "#4338CA"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Start here",
+        "pages": [
+          "index",
+          "installation",
+          "quickstart",
+          "connections",
+          "database-support"
+        ]
+      },
+      {
+        "group": "Work with data",
+        "pages": [
+          "querying",
+          "data-files",
+          "reports",
+          "report-exchange",
+          "assistant"
+        ]
+      },
+      {
+        "group": "Help and safety",
+        "pages": [
+          "privacy-and-safety",
+          "troubleshooting"
+        ]
+      }
+    ]
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Website",
+        "href": "https://dashspeare.com"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Downloads",
+      "href": "https://github.com/DashSpeare/DashSpeareMac/releases"
+    }
+  }
+}

@@ -1,0 +1,38 @@
+name: Feature request
+description: Something you would like to do in DashSpeare.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Everyone can read this request. Leave out server names and real data.
+  - type: textarea
+    id: goal
+    attributes:
+      label: What do you want to do?
+      description: Describe the task, not only the button.
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it now?
+  - type: input
+    id: engine
+    attributes:
+      label: Database
+      description: If it matters, for example SQL Server 2022.
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What result would solve the problem?
+      description: Describe the outcome and who needs it. Use invented data if an example helps.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Before you send
+      options:
+        - label: I checked existing issues and removed credentials, private addresses and real data.
+          required: true

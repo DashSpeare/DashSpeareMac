@@ -1,0 +1,37 @@
+---
+title: "Connections, SSH and TLS"
+description: "Connect with the correct engine, verified encryption and a restricted account."
+---
+
+## Choose the engine and database
+
+Use **File ▸ New Connection…**. Choose the engine that matches the server; a similar SQL grammar does not make the network protocols interchangeable.
+
+| Engine | Common port | Additional detail |
+| --- | --- | --- |
+| PostgreSQL | 5432 | Database name; Supabase and Neon also have connection tiles. |
+| SQL Server | 1433 | Database and authentication method. |
+| MySQL / MariaDB | 3306 | Choose a database after connecting if needed. |
+| Oracle | 1521 | Service name; encrypted TCPS commonly uses 2484. |
+| MongoDB | 27017 | Database and, when different, authentication database. |
+| Redis / Valkey | 6379 | Database number and credentials where required. |
+
+These are common defaults, not instructions to change a server's configuration. Use the host, port, certificate and permissions supplied by its administrator. [Database support](database-support.mdx) describes Preview engines.
+
+## Encryption and identity
+
+Keep **Encryption** enabled and prefer **Required, verified**. If a certificate is untrusted or changed, compare its identity with the administrator's information before remembering it. Do not turn encryption off to dismiss a certificate failure.
+
+The connection capsule shows the active connection and whether it is read-only. Use a restricted database account even when app-level read-only checks are enabled.
+
+## SSH and proxies
+
+Use **SSH Settings…** for a server reachable through an SSH host. Confirm the SSH host key independently before trusting it, especially when it changes. Configure the database host as it is reached through that route.
+
+If the network requires a proxy, set its type and address in the connection. Database and engine capabilities can differ through a tunnel; a successful connection test does not prove every operation works.
+
+## Save, reconnect and disconnect
+
+Passwords are stored in Keychain. Control-click a saved connection and choose **Edit Connection…** to change it; changes apply on the next connection. Use **File ▸ Disconnect** to close the current connection. **Settings ▸ General ▸ Reopen last session's connections** controls reconnection at launch.
+
+See [troubleshooting](troubleshooting.mdx) for a failed test. Do not put connection strings or private hostnames in public issues.

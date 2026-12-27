@@ -1,0 +1,24 @@
+# Only reviewed documentation and distribution metadata belong here.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/CHANGELOG.md
+!/SECURITY.md
+!/SUPPORT.md
+!/BUG_REPORTING.md
+!/appcast.xml
+!/.github/
+/.github/*
+!/.github/ISSUE_TEMPLATE/
+/.github/ISSUE_TEMPLATE/*
+!/.github/ISSUE_TEMPLATE/bug_report.yml
+!/.github/ISSUE_TEMPLATE/feature_request.yml
+!/.github/ISSUE_TEMPLATE/config.yml
+!/docs/
+/docs/*
+!/docs/docs.json
+!/docs/*.mdx
+!/docs/images/
+/docs/images/*
+!/docs/images/app-icon.png

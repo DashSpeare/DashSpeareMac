@@ -1,0 +1,35 @@
+---
+title: "Database support and Preview limits"
+description: "Support is specific to the engine and operation."
+---
+
+## Start with the main engines
+
+**PostgreSQL and SQL Server** are the main database workflows for this version. The app also offers local SQLite and DuckDB files, MySQL and MariaDB connections, and connections across document, key-value, graph, time-series, search, vector and cloud database families.
+
+A connection tile is not a promise that every engine supports the same catalog, query language, plans, edits, cancellation, backup or report behavior. Read the disclosure on that connection form and **Help ▸ DashSpeare Help ▸ Preview engines**.
+
+## Choose by the work you need
+
+| Family | Examples offered | Important boundary |
+| --- | --- | --- |
+| Relational and local files | PostgreSQL, SQL Server, MySQL, MariaDB, SQLite, DuckDB | Features, server versions and write support vary. |
+| Other SQL engines | Oracle, ClickHouse, CockroachDB, TiDB, Trino and compatible services | Many are marked Preview; compatibility does not establish hosted-service behavior. |
+| Documents and key-value | MongoDB, Redis, Valkey, etcd | Document fields can be inferred from a sample; key and command semantics differ from SQL tables. |
+| Graph, time-series and search | Neo4j, InfluxDB, Elasticsearch, OpenSearch | Use the engine's language and operation-specific limits. |
+| Vector | Qdrant; read-only Weaviate object browsing | Collection and search workflows are bounded; do not assume relational editing or arbitrary scale. |
+| Cloud and warehouse | BigQuery, Snowflake, Databricks, DynamoDB, Athena and other offered services | Several are read-only and have only emulator or recorded-response coverage, not live-account validation. |
+
+Supabase and Neon are PostgreSQL connection routes. A local MongoDB or Elasticsearch test does not establish MongoDB Atlas or Elastic Cloud behavior. Service credentials, billing and network rules remain the provider's responsibility.
+
+## Limits that affect a workflow
+
+- Some engines only read. Production is always read-only across engines.
+- Cancellation is not supported by every service. Stopping the local wait may leave server work running.
+- MongoDB field types are sampled. MongoDB versions before 6.0 are refused.
+- Greenplum writes are limited to major version 6; OceanBase writes to major version 4. Other versions are read-only.
+- Oracle 12.2 through 21c and several hosted services have not been validated against real systems.
+- Teradata has no direct connection driver.
+- Cloud services can bill for scans and queries, even if you stop waiting.
+
+Test the exact server version and operations you need with invented data before using an important database. Include engine and version when [reporting a problem](../BUG_REPORTING.md).

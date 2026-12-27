@@ -1,0 +1,39 @@
+---
+title: "Install and update"
+description: "Requirements, verified downloads and the macOS update workflow."
+---
+
+## Requirements
+
+- macOS **26.5 or later**.
+- An Apple silicon or Intel Mac. Official release packages contain both architectures.
+- Network access to connect to a server or an external assistant provider. Local files and the Sample Store can be used offline.
+
+No license activation is required for DashSpeare 0.1.0. Database and model-provider services can have their own access requirements and charges.
+
+## Download and install
+
+Download only from the [DashSpeare Releases page](https://github.com/DashSpeare/DashSpeareMac/releases). If the page lists no release, no official binary is available there.
+
+1. Download the DMG and its matching `.sha256` file from the same release.
+2. Verify the file as described below.
+3. Open the DMG and drag **DashSpeare** to **Applications**.
+4. Open the app from Applications. Keep macOS security checks enabled.
+
+Official packages use Developer ID signing and Apple notarization. If macOS rejects a download, stop and use [troubleshooting](troubleshooting.mdx); do not disable Gatekeeper or remove quarantine to force it open.
+
+## Verify a download
+
+In Terminal, change to the folder containing both downloaded files and run:
+
+```bash
+shasum -a 256 -c DashSpeare-0.1.0-1.dmg.sha256
+```
+
+The result should name the DMG and say **OK**. If it fails, do not open the file. Download both files again from the same release. A matching checksum detects a damaged or mismatched download; it is not a substitute for macOS signature checks.
+
+## Updates
+
+Choose **DashSpeare ▸ Check for Updates…**. Automatic checks can be controlled in **Settings ▸ Updates**. Update availability comes from the public signed-update feed in this repository; update downloads come from its GitHub Releases.
+
+Review [CHANGELOG.md](../CHANGELOG.md) before installing. Finish or discard pending edits before quitting for an update. Saved app settings and reports are separate from the application bundle; replacing the app is not a database backup.

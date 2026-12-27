@@ -1,0 +1,34 @@
+---
+title: "Troubleshooting"
+description: "Diagnose a problem without exposing data or bypassing macOS security."
+---
+
+## A connection fails
+
+Use **Test Connection** after each change. Check the engine, host, port, database and network or VPN. For a local-network server, check **System Settings ▸ Privacy & Security ▸ Local Network**.
+
+An authentication error can mean a wrong, expired or locked credential. A certificate error needs the correct host and trusted identity, not disabled encryption. Confirm changed certificates and SSH keys with the administrator.
+
+If another service answers at the port, check the engine and listener. For Oracle encryption, use the TCPS listener; for an SSH route, check how the destination is addressed from the SSH host.
+
+## Editing is unavailable
+
+Inspect read-only state, environment, engine capability, permissions and whether the result has an editable key. Production remains read-only. Staging write access is temporary and limited to supported engines. Hover a disabled command to read its explanation.
+
+## A query or export takes too long
+
+Start with a smaller bounded read and inspect the plan where supported. Use **Cancel**. Do not assume the server stopped if the service has no server-side cancellation. Exports can need temporary storage and server permissions; check the error and available disk space.
+
+## A local file is missing or blocked
+
+Choose it again through the app's file picker so macOS grants access. Check whether another app has locked it and whether it is the expected file type. Do not move or delete a file another application is using.
+
+If the saved connection list is damaged, the app can offer **Use Last Good Copy**. Review the message rather than deleting app data; the damaged file is retained and saved passwords stay in Keychain.
+
+## macOS refuses a download
+
+Download again from [GitHub Releases](https://github.com/DashSpeare/DashSpeareMac/releases), verify the checksum and confirm the macOS requirement. Do not bypass Gatekeeper, remove quarantine or run a downloaded command that weakens security. Contact support if an official package is rejected.
+
+## Report an app failure
+
+Use **Help ▸ Show Crash Reports in Finder** if available. DashSpeare does not automatically send these reports. Inspect the report for private paths and data before sharing a minimal excerpt. Follow [bug reporting](../BUG_REPORTING.md); send suspected security problems [privately](../SECURITY.md).

@@ -1,0 +1,30 @@
+---
+title: "Data files, imports and exports"
+description: "Analyze local files and review the scope before data leaves the app."
+---
+
+## Open a file
+
+Use **File ▸ Open…** for SQLite or DuckDB databases and supported data files, including CSV, Excel, JSON and Parquet. No database server is needed.
+
+A value such as `03/04/2025` or `1.234` can be ambiguous. Use **File ▸ Data File Columns…** to review types, separators, encoding and excluded rows. A data-file result is not proof that every original value has the inferred type.
+
+## Import and export
+
+Use the app's import workflow for CSV, Excel, JSON, XML or Parquet. Review the target connection, table and mapping before writing. Staging and production restrictions still apply.
+
+Results and tables can be exported in supported formats including CSV, Excel, JSON, SQL and Parquet. Inspect which rows, columns and masking rules are included. Files contain data that other people or software can read. Prefer a small sample while testing a workflow.
+
+A Parquet extract can represent timestamps as text. Check the export's disclosed conversion and compare a few representative values after reopening it.
+
+## Backups
+
+DashSpeare provides backup and restore workflows for supported engines. Some require the database vendor's tools. Confirm the tool version and destination; a successful result export is not a full server backup.
+
+Restore into a separate development database or file and verify it before relying on a backup. On staging and production, backup is limited to PostgreSQL, MySQL and MariaDB, and restore is refused. On those engines, backup can briefly hold schema changes and queries behind locks; it stops when the Mac sleeps.
+
+## Local scheduling
+
+Scheduled exports and alerts work only while DashSpeare is open and the Mac is awake. Scheduled exports also need the connection to be connected. They are not a hosted job service.
+
+Data extracts are not encrypted on disk. Choose storage with appropriate access controls and disk encryption. See [privacy and safety](privacy-and-safety.mdx).

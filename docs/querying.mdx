@@ -1,0 +1,28 @@
+---
+title: "Queries and row edits"
+description: "Read results, inspect plans and review changes before committing."
+---
+
+## Run against the intended connection
+
+A query tab keeps its connection. Check the tab and the connection capsule before running a statement, especially when several databases are open. Run the statement at the caret or the selected script, using syntax for that engine.
+
+Completion, saved queries, snippets and history help reuse work. Review pasted SQL before executing it. A script may contain several statements with different effects.
+
+## Inspect and stop
+
+Read the result grid, filter and sort the rows, and compare results when investigating a change. Sampling or row limits affect what a result represents; respect the coverage the app displays.
+
+Use **Query ▸ Explain** where supported to inspect a plan. Explain behavior differs by engine; an operation that actually executes a query needs the same review as the query itself. Use **Cancel** when a read is no longer needed. Some Preview services cannot interrupt the server; stopping the app's wait does not cancel server work or its charges.
+
+## Edit supported rows
+
+A read/write connection and an editable result are required. Changes are staged in the grid until you review and commit them. Inspect the SQL and affected scope first. Use a stable key and test against a development database.
+
+A deleted row cannot be recovered after commit by undoing in the editor. Uncommitted grid changes do not survive an unexpected app or Mac shutdown. Conflict detection varies by engine; MongoDB and ClickHouse row deletes use the key and cannot detect every concurrent change.
+
+## Connection safety
+
+Production connections are always read-only. Staging opens read-only; PostgreSQL, MySQL and SQL Server can allow writes for 15 minutes. Other staging engines remain read-only. New development connections also open read-only unless the default is changed in Settings.
+
+Use restricted server permissions as well as these checks. Server-side functions and views can have effects that a client cannot fully infer. See [privacy and safety](privacy-and-safety.mdx).

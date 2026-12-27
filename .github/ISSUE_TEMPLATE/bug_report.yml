@@ -1,0 +1,65 @@
+name: Bug report
+description: Something in DashSpeare does not work as it should.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everyone can read this report. Leave out passwords, connection addresses, server names and real data, also in pictures.
+        For a security problem, email support@dashspeare.com privately instead of submitting this form.
+  - type: input
+    id: version
+    attributes:
+      label: DashSpeare version and build
+      description: Choose DashSpeare ▸ About DashSpeare. For example 0.1.0 (1).
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and processor
+      description: Choose Apple menu ▸ About This Mac. Include Apple silicon or Intel; omit serial numbers.
+    validations:
+      required: true
+  - type: input
+    id: engine
+    attributes:
+      label: Database and its version
+      description: For example PostgreSQL 17. Leave this empty if no database is involved.
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you did
+      description: One step on each line, so that we can do the same.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: Error message
+      description: Read it before you paste it. It can hold server names or data.
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does this happen?
+      options:
+        - Every time
+        - Sometimes
+        - Once
+        - Not sure
+    validations:
+      required: true
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Before you send
+      options:
+        - label: This report holds no passwords, server names or real data.
+          required: true

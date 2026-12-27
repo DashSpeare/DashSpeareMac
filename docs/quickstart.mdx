@@ -1,0 +1,38 @@
+---
+title: "Your first workflow"
+description: "Try invented data, then connect, query, explore and report."
+---
+
+## Try without credentials
+
+1. In the Welcome window choose **Try the Sample Store**, or choose **File ▸ Open Sample Store**.
+2. Open **Sample Store Overview** to see its report and slicers.
+3. Open the **Sample Store sales** query tab and inspect the result.
+4. Use **Tour the Sample Store** in Database Home to follow the guided steps.
+
+The shop, customers and orders are invented. Sample results are not evidence about your own business. The assistant step needs a configured model; the other sample steps work offline.
+
+## Connect your database
+
+1. Choose **File ▸ New Connection…** and select your database engine.
+2. Enter its host, port, database and sign-in details. Keep encryption enabled.
+3. Use **Test Connection** before saving.
+4. Connect and browse a small table. New connections open read-only by default.
+
+[Connections](connections.mdx) explains the fields and [database support](database-support.mdx) explains engine limits.
+
+## Ask a small question
+
+Open a query tab and begin with a bounded read. On PostgreSQL or SQL Server, this standalone example returns one value without reading a table:
+
+```sql
+SELECT 1 AS example_value;
+```
+
+Use your database's syntax when reading real tables. Confirm the connection named by the tab, run the statement and inspect the result. Stop a long-running read with **Cancel**.
+
+## Make a report
+
+Explore a result, select fields for a chart, then choose **Add to Report** and create a report page. Arrange the card, add another visual and a slicer, and check that the page answers the original question.
+
+Before sharing, read [charts and reports](reports.mdx) and [privacy and safety](privacy-and-safety.mdx). A report or export can contain SQL and values even when it contains no password.
