@@ -35,9 +35,9 @@ Capabilities depend on the engine and connection permissions. [Database support]
 
 ## Get started
 
-**Download status:** no downloadable release is published in this repository. These guides describe version 0.1.0. Available binaries are listed on the [Releases page](https://github.com/DashSpeare/DashSpeareMac/releases).
+**Available now: DashSpeare 0.1.0 · Build 1.** [Download the signed, notarized DMG](https://github.com/DashSpeare/DashSpeareMac/releases/download/v0.1.0/DashSpeare-0.1.0-1.dmg) · [SHA-256 checksum](https://github.com/DashSpeare/DashSpeareMac/releases/download/v0.1.0/DashSpeare-0.1.0-1.dmg.sha256). The app is a universal binary for Apple silicon and Intel Macs.
 
-When a signed DMG is available there:
+To install:
 
 1. Download the DMG and its matching `.sha256` file from the same release.
 2. Open the DMG and drag **DashSpeare** to **Applications**.
@@ -66,7 +66,7 @@ The built-in **Sample Store** lets you try this without providing database crede
 
 ## What changed
 
-**0.1.0 · Build 1** is the first version documented here:
+**0.1.0 · Build 1** is the first public release:
 
 - A native workspace for database connections, SQL, result exploration and reports.
 - Reusable relationships and measures, charts, report pages and interactive slicers.

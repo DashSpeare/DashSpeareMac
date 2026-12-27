@@ -1,8 +1,8 @@
 # Changelog
 
-Version notes describe behavior and limits. Download availability is recorded on [GitHub Releases](https://github.com/DashSpeare/DashSpeareMac/releases); no downloadable release is published in this repository.
+Version notes describe behavior and limits. Signed, notarized downloads and checksums are available on [GitHub Releases](https://github.com/DashSpeare/DashSpeareMac/releases).
 
-## [0.1.0]
+## [0.1.0] — 2026-12-27
 
 Build **1** · macOS **26.5 or later** · English and Vietnamese.
 
