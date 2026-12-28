@@ -2,9 +2,20 @@
 
 Native SQL client, database management and business intelligence for Mac.
 
-[Download for Mac](https://github.com/DashSpeare/DashSpeareMac/releases/download/v0.1.0/DashSpeare-0.1.0-1.dmg) · [Website](https://dashspeare.com/) · [Documentation](docs/index.mdx) · [Support](SUPPORT.md)
+[Download for Mac](https://github.com/DashSpeare/DashSpeareMac/releases/download/v0.2.0/DashSpeare-0.2.0-2.dmg) · [Website](https://dashspeare.com/) · [Documentation](docs/index.mdx) · [Support](SUPPORT.md)
 
 ## Changelog
+
+### 0.2.0 · Build 2 — December 28, 2026
+
+Available for **macOS 26.5 or later**, on **Apple silicon and Intel**. English and Vietnamese. Developer ID signed and Apple notarized.
+
+- Pro licensing for one named user on up to two Macs, with activation, status checks and deactivation in the app.
+- [License Manager](https://dashspeare.com/license-manager) for purchase recovery, license details and device management.
+- Free includes 10 saved Analyses, 3 Reports and 3 pages per Report. Existing work remains editable at the creation limit; Pro removes these capacity limits.
+- Pro app access is perpetual, with 12 months of updates and email support. Optional coverage extensions add 12 months without automatic renewal.
+
+[Full changelog](CHANGELOG.md) · [Release notes](https://github.com/DashSpeare/DashSpeareMac/releases/tag/v0.2.0) · [SHA-256 checksum](https://github.com/DashSpeare/DashSpeareMac/releases/download/v0.2.0/DashSpeare-0.2.0-2.dmg.sha256)
 
 ### 0.1.0 · Build 1 — December 27, 2026
 

@@ -2,17 +2,17 @@
 
 Version notes describe behavior and limits. Signed, notarized downloads and checksums are available on [GitHub Releases](https://github.com/DashSpeare/DashSpeareMac/releases).
 
-## [0.2.0] — 2026-12-28
+## [0.2.0](https://github.com/DashSpeare/DashSpeareMac/releases/tag/v0.2.0) — 2026-12-28
 
 Build **2** · macOS **26.5 or later** · English and Vietnamese.
 
 ### Licensing and capacity
 
 - Pro licensing for one named user on up to two Macs, with license activation, status checks and deactivation in the app.
-- Purchase recovery and device management through the License Manager.
+- Purchase recovery, license details and device management through the [License Manager](https://dashspeare.com/license-manager).
 - Free includes 10 saved Analyses, 3 Reports and 3 pages per Report. Measures, calculated fields, cards and slicers remain unmetered. Existing work remains editable when a creation limit is reached.
 - Pro removes these analysis and report capacity limits. Database connections, queries and the core workspace remain available in Free.
-- Pro app access is perpetual. Update and email-support coverage is time-limited; an optional extension adds 12 months without an automatic renewal. Coverage expiry does not revoke perpetual app access.
+- Pro app access is perpetual. Includes 12 months of updates and email support; an optional extension adds 12 months without an automatic renewal. Coverage expiry does not revoke perpetual app access.
 
 ## [0.1.0] — 2026-12-27
 
