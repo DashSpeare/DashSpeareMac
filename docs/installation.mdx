@@ -9,11 +9,11 @@ description: "Requirements, verified downloads and the macOS update workflow."
 - An Apple silicon or Intel Mac. Official release packages contain both architectures.
 - Network access to connect to a server or an external assistant provider. Local files and the Sample Store can be used offline.
 
-No license activation is required for DashSpeare 0.1.0. Database and model-provider services can have their own access requirements and charges.
+DashSpeare 0.2.0 starts in Free without a license key. Pro requires activation; see [pricing and license terms](https://dashspeare.com/pricing). Database and model-provider services can have their own access requirements and charges. DashSpeare 0.1.0 remains available as a legacy release with its original Free rights.
 
 ## Download and install
 
-**DashSpeare 0.1.0 (build 1) is available now.** Download the [signed, notarized DMG](https://github.com/DashSpeare/DashSpeareMac/releases/download/v0.1.0/DashSpeare-0.1.0-1.dmg) and its [SHA-256 checksum](https://github.com/DashSpeare/DashSpeareMac/releases/download/v0.1.0/DashSpeare-0.1.0-1.dmg.sha256) from the [official release](https://github.com/DashSpeare/DashSpeareMac/releases/tag/v0.1.0).
+**DashSpeare 0.2.0 (build 2) is available now.** Download the [signed, notarized DMG](https://github.com/DashSpeare/DashSpeareMac/releases/download/v0.2.0/DashSpeare-0.2.0-2.dmg) and its [SHA-256 checksum](https://github.com/DashSpeare/DashSpeareMac/releases/download/v0.2.0/DashSpeare-0.2.0-2.dmg.sha256) from the [official release](https://github.com/DashSpeare/DashSpeareMac/releases/tag/v0.2.0).
 
 1. Download the DMG and its matching `.sha256` file from the same release.
 2. Verify the file as described below.
@@ -27,7 +27,7 @@ Official packages use Developer ID signing and Apple notarization. If macOS reje
 In Terminal, change to the folder containing both downloaded files and run:
 
 ```bash
-shasum -a 256 -c DashSpeare-0.1.0-1.dmg.sha256
+shasum -a 256 -c DashSpeare-0.2.0-2.dmg.sha256
 ```
 
 The result should name the DMG and say **OK**. If it fails, do not open the file. Download both files again from the same release. A matching checksum detects a damaged or mismatched download; it is not a substitute for macOS signature checks.
